@@ -638,14 +638,19 @@ esbuild@0.28.1:
     "@esbuild/win32-ia32" "0.28.1"
     "@esbuild/win32-x64" "0.28.1"
 
-esptool-js@^0.6.1:
-  version "0.6.1"
-  resolved "https://registry.yarnpkg.com/esptool-js/-/esptool-js-0.6.1.tgz#dc36d6423d7f5007a859025b7a87c185f88b2294"
-  integrity sha512-WNgQTfaEIgHyEiT56pI5v7Tq6Pzjc2XaibLxAtWY4v3zE2Ofk5ImkJY5foEUr0JrdkfHWf6rNizAewN4/kSpHw==
+esp-flasher-stub@^1.5.0:
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/esp-flasher-stub/-/esp-flasher-stub-1.5.0.tgz#6bdbe36d19f4e02d923964073833c60064fbd196"
+  integrity sha512-EzT5sZXggqUB+yHeSPhKXKfmpzSaTtND7xbBEO19JTDnIfOhT6LA/yKYDmD12IDd6ZCGBpCb7pp15i3VXgqmNw==
+
+esptool-js@^0.8.0:
+  version "0.8.1"
+  resolved "https://registry.yarnpkg.com/esptool-js/-/esptool-js-0.8.1.tgz#04c3489e363dcb89ac70e82d501b8d8880a1b02a"
+  integrity sha512-pr+CruYIBWisdrM+BkmG7RY67Torfp3dXzjUvmFdbg1Wga5n8KkH062JoFf/YOO/Gx4MRPHYyG5uejMXwSunrQ==
   dependencies:
     atob-lite "^2.0.0"
+    esp-flasher-stub "^1.5.0"
     pako "^2.1.0"
-    tslib "^2.4.1"
 
 fdir@^6.5.0:
   version "6.5.0"
@@ -869,7 +874,7 @@ tinyglobby@^0.2.17:
     fdir "^6.5.0"
     picomatch "^4.0.4"
 
-tslib@^2.4.0, tslib@^2.4.1:
+tslib@^2.4.0:
   version "2.8.1"
   resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.8.1.tgz#612efe4ed235d567e8aba5f2a5fab70280ade83f"
   integrity sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==
